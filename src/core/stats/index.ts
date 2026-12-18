@@ -74,9 +74,13 @@ export async function resetStats(backend: StorageBackend): Promise<LocalStats> {
 }
 
 export function storeReviewUrl(): string {
+  // Изменено в проекте «Чёрный заслон»: просьба об отзыве вела на страницу
+  // оригинального Offsend в магазинах. Ведём на собственную страницу расширения
+  // в Firefox Add-ons; для браузеров без собственного листинга — на репозиторий
+  // проекта. TODO: заменить на ссылку Chrome Web Store, когда листинг будет одобрен.
   const browserName = import.meta.env.BROWSER;
   if (browserName === 'firefox') {
-    return 'https://addons.mozilla.org/firefox/addon/offsend/';
+    return 'https://addons.mozilla.org/firefox/addon/chyorny-zaslon/';
   }
-  return 'https://chromewebstore.google.com/detail/offsend/kaaoodakdpdbdjcbhdbcodfjpfaiaaig';
+  return 'https://github.com/corsi32/chyorny-zaslon';
 }
