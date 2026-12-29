@@ -76,7 +76,7 @@ export async function resetStats(backend: StorageBackend): Promise<LocalStats> {
 export function storeReviewUrl(): string {
   const browserName = import.meta.env.BROWSER;
   if (browserName === 'firefox') {
-    return 'https://addons.mozilla.org/firefox/addon/offsend/';
+    return 'https://addons.mozilla.org/ru/firefox/addon/chyorny-zaslon/';
   }
-  return 'https://chromewebstore.google.com/detail/offsend/kaaoodakdpdbdjcbhdbcodfjpfaiaaig';
+  return 'https://github.com/corsi32/chyorny-zaslon/';
 }
